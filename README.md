@@ -2,7 +2,7 @@
 
 ## **About:** 
 
-[Bugsmirror Defender](https://bugsmirror.com/bugsmirror-defender) is a powerful **mobile app shielding solution**. It’s a SDK based on **RASP (Runtime Application Self-Protection)** technology that enables mobile apps to detect, defend, and respond to 45+ runtime security threats. Built for Android, iOS and cross-platform apps, Defender protects apps even in the absence of network connectivity.
+[Bugsmirror Defender](https://bugsmirror.com/bugsmirror-defender) is a powerful **mobile app shielding solution**. It’s a SDK based on **RASP (Runtime Application Self-Protection)** technology that enables mobile apps to detect, defend, and respond to 200+ runtime security threats. Built for Android, iOS and cross-platform apps, Defender protects apps even in the absence of network connectivity.
 
 ## **Bugsmirror Defender – In-App Mobile Runtime Protection (RASP)**
 
